@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup - Wild&Green</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4fff4;
+      color: #1b3d1b;
+    }
+
+    header {
+      background: #1f7a1f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      width: 100%;
+      max-width: 500px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 { text-align: center; color: #1f7a1f; }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0;
+      border: 1px solid #b5e7b5;
+      border-radius: 6px;
+    }
+
+    input:focus {
+      background: #eaffea;
+      border-color: #1f7a1f;
+    }
+
+    span { color: red; font-size: 12px; }
+
+    .btn {
+      display: block;
+      width: 100%;
+      background: #1f7a1f;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 10px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn:hover { background: #155c15; }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #1f7a1f;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Wild&Green</h1>
+  <h3>Join our mission 🌱</h3>
+</header>
+
+<main>
+  <section>
+    <h2>Create an Account</h2>
+
+    <form onsubmit="return validateForm()">
+
+      <label>Full Name:</label>
+      <input type="text" id="name">
+      <span id="nameError"></span>
+
+      <label>Birthdate:</label>
+      <input type="date" id="birth">
+      <span id="birthError"></span>
+
+      <label>Sex:</label><br>
+      <input type="radio" name="sex"> Male
+      <input type="radio" name="sex"> Female
+      <br><span id="sexError"></span>
+
+      <label>Email:</label>
+      <input type="text" id="email">
+      <span id="emailError"></span>
+
+      <label>Username:</label>
+      <input type="text" id="username">
+      <span id="userError"></span>
+
+      <label>Password:</label>
+      <input type="password" id="pass">
+      <span id="passError"></span>
+
+      <label>Confirm Password:</label>
+      <input type="password" id="confirm">
+      <span id="confirmError"></span>
+
+      <label>Favorite Animal:</label>
+      <select id="animal">
+        <option value="">-- choose --</option>
+        <option>Lion</option>
+        <option>Panda</option>
+        <option>Elephant</option>
+      </select>
+      <span id="animalError"></span>
+
+      <label>How will you help?</label><br>
+      <input type="checkbox" name="help"> Plant trees
+      <input type="checkbox" name="help"> Donate
+      <input type="checkbox" name="help"> Share info
+      <br><span id="helpError"></span>
+
+      <label>Join events?</label><br>
+      <input type="radio" name="join"> Yes
+      <input type="radio" name="join"> No
+      <br><span id="joinError"></span>
+
+      <button type="submit" class="btn">Join Wild&Green 🌍</button>
+
+      <a href="home.html" class="btn">← Back to Homepage</a>
+
+    </form>
+
+    <p id="successMsg" style="text-align:center; color:green;"></p>
+  </section>
+</main>
+
+
+<footer>
+  <p>© Wild&Green</p>
+</footer>
+
+<!-- ✅ EXTERNAL JS LINK -->
+<script src="script.js"></script>
+
+</body>
+</html>
